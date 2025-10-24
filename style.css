@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    background-color: black;
+}
+.card{
+    max-width:370px;
+    width:100%;
+    background-color: white;
+    border-radius: 24px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    padding:25px;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    position: relative;
+    border-radius: 24px;
+}
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    border-radius:24px 24px 0 0;
+    height:36%;
+    width:100%;
+    background-color: pink;
+}
+.pic{
+    height:150px;
+    width: 150px;
+    position:relative;
+    border-radius: 50%;
+    background-color: rgb(112, 178, 216);
+    padding:4px;
+    margin-bottom:10px;
+    
+}
+.profile{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+    border-radius:50%;
+    border:1px solid black;
+}
+.text{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+}
+.name{
+    font-size:25px;
+    font-weight:500px;
+}
+.media-buttons{
+    display:flex;
+    align-items: center;
+    margin-top: 8px;
+}
+.link{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+
+    margin-top:2px;
+    height:34px;
+    width:34px;
+    border-radius:50px;
+    background-color: rgb(112, 178, 216);
+    color:white;
+    margin: 0 8px;
+    font-size:18px;
+}
+.buttons{
+    display:flex;
+    align-items:center;
+    margin-top:10px;
+    
+}
+.button{
+    font-size:17px;
+    border:none;
+    border-radius:24px;
+    margin:0 10px;
+    background-color: pink;
+    padding: 10px 24px;
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+.button:hover{
+    background-color:rgb(231, 28, 150);
+}
+.love{
+    margin-top:12px;
+}
+.heart{
+
+    display:flex;
+    
+    align-items:center;
+}
